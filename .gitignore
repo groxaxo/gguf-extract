@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+output/
+tensor-types/
+recipes/
+*.gguf
+*.gguf.json
+ud_results.json
+*.log
+.venv/
+.env
